@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodPanda Express - Dynamic Cart System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1> FoodPanda Express</h1>
+            <p>Select your favorite meals and calculate total bill live</p>
+        </header>
+
+        <main class="main-content">
+            <!-- left side menu list -->
+            <section class="menu-section">
+                <h2>Available Menu</h2>
+                <div class="filter-buttons">
+                    <button id="filter-all" class="btn active">All Items</button>
+                    <button id="filter-fastfood" class="btn">Fast Food</button>
+                    <button id="filter-desi" class="btn">Desi Specials</button>
+                </div>
+                <div id="menu-grid" class="menu-grid"></div>
+            </section>
+
+            <!-- Right Side Order Cart -->
+            <section class="cart-section">
+                <h2>Your Order Cart</h2>
+                <ul id="cart-items" class="cart-items-list">
+                    <li class="empty-msg">Cart is empty! Add items from menu.</li>
+                </ul>
+                
+                <div class="bill-summary">
+                    <div class="summary-line">
+                        <span>Subtotal:</span>
+                        <span id="subtotal-val">0 PKR</span>
+                    </div>
+                    <div class="summary-line">
+                        <span>Delivery Fee:</span>
+                        <span id="delivery-val">0 PKR</span>
+                    </div>
+                    <hr>
+                    <div class="summary-line grand-total">
+                        <span>Grand Total:</span>
+                        <span id="grand-val">0 PKR</span>
+                    </div>
+                    <button id="checkout-btn" class="checkout-btn" disabled>Checkout Order</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
